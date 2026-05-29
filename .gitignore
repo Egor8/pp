@@ -16,7 +16,7 @@ mobile/android/
 mobile/ios/
 
 # Сборки и большие файлы
-*.apk
+
 *.aab
 *.ipa
 
