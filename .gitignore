@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# База данных (создаётся при запуске)
+backend/taskmanager.db
+backend/*.db
+
+# Node / Expo
+mobile/node_modules/
+mobile/.expo/
+mobile/android/
+mobile/ios/
+
+# Сборки и большие файлы
+*.apk
+*.aab
+*.ipa
+
+# IDE и система
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Логи
+*.log

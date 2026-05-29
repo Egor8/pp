@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "TaskManager Mobile",
+    "slug": "taskmanager-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0d6efd"
+    },
+    "android": {
+      "package": "com.enterprise.taskmanager",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#0d6efd"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.enterprise.taskmanager"
+    },
+    "plugins": [
+      "expo-sqlite"
+    ]
+  }
+}

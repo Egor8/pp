@@ -1,0 +1,58 @@
+body {
+  background-color: #f4f6f9;
+}
+
+.task-row {
+  cursor: pointer;
+  transition: filter 0.15s ease;
+}
+
+.task-row:hover {
+  filter: brightness(0.97);
+}
+
+.priority-1,
+.priority-2 {
+  background-color: #d4edda !important;
+}
+
+.priority-3 {
+  background-color: #fff3cd !important;
+}
+
+.priority-4,
+.priority-5 {
+  background-color: #f8d7da !important;
+}
+
+.due-overdue {
+  color: #dc3545;
+  font-weight: 700;
+}
+
+.due-soon {
+  color: #fd7e14;
+  font-weight: 600;
+}
+
+.badge-status-new {
+  background-color: #6c757d;
+}
+
+.badge-status-in_progress {
+  background-color: #0d6efd;
+}
+
+.badge-status-done {
+  background-color: #198754;
+}
+
+.page-item.active .page-link {
+  z-index: 1;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 2rem;
+  color: #6c757d;
+}
